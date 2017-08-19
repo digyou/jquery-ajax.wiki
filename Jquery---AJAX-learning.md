@@ -107,3 +107,4 @@ function getType(id) {
 ```
 
 ##### Result
+![](https://github.com/digyou/jquery-ajax/blob/master/1.png?raw=true)
